@@ -8,8 +8,10 @@ a file or console.
 ## Requirements
 
 - .NET 8.0, Windows, x64
-- AutoCAD 2025 installed (the project references `accoremgd.dll` / `acmgd.dll` from the AutoCAD
-  install directory; they are not redistributed)
+- Targets the AutoCAD 2025 managed API, via Autodesk's official
+  [`AutoCAD.NET`](https://www.nuget.org/packages/AutoCAD.NET) NuGet package — no local AutoCAD
+  installation is needed to build. AutoCAD itself is only required at runtime, to load and run
+  the plugin that references this sink.
 
 ## Installation
 

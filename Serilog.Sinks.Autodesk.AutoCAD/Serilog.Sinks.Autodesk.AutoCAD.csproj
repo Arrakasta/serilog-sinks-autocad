@@ -8,22 +8,10 @@
 		<ImplicitUsings>enable</ImplicitUsings>
 		<AssemblyName>Serilog.Sinks.Autodesk.AutoCAD</AssemblyName>
 		<RootNamespace>Serilog.Sinks.Autodesk.AutoCAD</RootNamespace>
-		<NoWarn>MSB3277</NoWarn>
 	</PropertyGroup>
 
 	<ItemGroup>
-		<!-- AutoCAD assemblies — not copied to output, loaded from AutoCAD installation -->
-		<Reference Include="accoremgd">
-			<HintPath>C:\Program Files\Autodesk\AutoCAD 2025\accoremgd.dll</HintPath>
-			<Private>False</Private>
-		</Reference>
-		<Reference Include="acmgd">
-			<HintPath>C:\Program Files\Autodesk\AutoCAD 2025\acmgd.dll</HintPath>
-			<Private>False</Private>
-		</Reference>
-	</ItemGroup>
-
-	<ItemGroup>
+		<PackageReference Include="AutoCAD.NET" Version="25.0.1" />
 		<PackageReference Include="Serilog" Version="2.10.0" />
 	</ItemGroup>
 

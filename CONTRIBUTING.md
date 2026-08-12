@@ -41,18 +41,16 @@ Describe the problem your proposal solves and how you suggest solving it. Explai
 
 1.  **Fork the repository.**
 2.  **Create a new branch** from `main`: `git checkout -b feature/your-enhancement`.
-3.  **Make your changes.** Ensure that new functionality is covered by tests.
-4.  **Ensure all tests pass** (`dotnet test`).
-5.  **Commit your changes.** We adhere to the [Conventional Commits](https://www.conventionalcommits.org/) specification.
-6.  **Push your changes to your fork** (`git push origin feature/your-enhancement`).
-7.  **Create a Pull Request** to our repository. Give it a clear title and describe the changes you've made. If your PR fixes an existing issue, please reference its number.
+3.  **Make your changes.**
+4.  **Commit your changes.** We adhere to the [Conventional Commits](https://www.conventionalcommits.org/) specification.
+5.  **Push your changes to your fork** (`git push origin feature/your-enhancement`).
+6.  **Create a Pull Request** to our repository. Give it a clear title and describe the changes you've made. If your PR fixes an existing issue, please reference its number.
 
 ## Setting Up Your Local Environment
 
-1.  Clone your fork: `git clone https://github.com/Arrakasta/Arrakasta.SimpleMVVM.git`
-2.  Navigate to the project directory: `cd Arrakasta.SimpleMVVM`
-4.  Build the project: `dotnet build`
-5.  Run the tests: `dotnet test`
+1.  Clone your fork: `git clone https://github.com/Arrakasta/serilog-sinks-autocad.git`
+2.  Navigate to the project directory: `cd serilog-sinks-autocad`
+3.  Build the project: `dotnet build`
 
 ## Coding Style
 

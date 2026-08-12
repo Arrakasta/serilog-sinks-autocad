@@ -10,9 +10,28 @@
 		<RootNamespace>Serilog.Sinks.Autodesk.AutoCAD</RootNamespace>
 	</PropertyGroup>
 
+	<PropertyGroup>
+		<PackageId>Serilog.Sinks.Autodesk.AutoCAD</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>Alexey Nis</Authors>
+		<Description>A Serilog sink that writes log events to the AutoCAD command-line editor via Editor.WriteMessage().</Description>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageProjectUrl>https://github.com/Arrakasta/serilog-sinks-autocad</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/Arrakasta/serilog-sinks-autocad</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageTags>serilog;sink;autocad;logging</PackageTags>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<IncludeSymbols>true</IncludeSymbols>
+		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
+	</PropertyGroup>
+
 	<ItemGroup>
 		<PackageReference Include="AutoCAD.NET" Version="25.0.1" />
 		<PackageReference Include="Serilog" Version="2.10.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="../README.md" Pack="true" PackagePath="\" />
 	</ItemGroup>
 
 </Project>

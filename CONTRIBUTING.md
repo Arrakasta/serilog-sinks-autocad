@@ -55,3 +55,16 @@ Describe the problem your proposal solves and how you suggest solving it. Explai
 ## Coding Style
 
 We follow the standard .NET coding conventions, defined in the `.editorconfig` file in the repository root. Please ensure your editor uses these settings.
+
+## Releasing
+
+Maintainers only. Pushing a tag matching `vX.Y.Z` triggers the `Publish` workflow, which packs
+`Serilog.Sinks.Autodesk.AutoCAD` with that version and pushes it to nuget.org:
+
+```
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+Requires a `NUGET_API_KEY` secret configured in the repository settings (an API key from
+nuget.org with push access to this package).
